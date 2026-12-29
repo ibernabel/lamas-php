@@ -21,6 +21,8 @@ node_modules/
 .env.local
 .env.development
 .env.staging
+.env.dusk.local
+.env.testing
 
 # Composer
 composer.lock
@@ -89,10 +91,8 @@ Thumbs.db
 .deployment
 
 # Misc development and system files
-.env.dusk.local
 .php-version
 .phpenv
-.env.testing
 .phpunit
 .php_cs.cache
 .php-cs-fixer.cache
@@ -101,7 +101,6 @@ Thumbs.db
 .php_cs.dist
 
 # Frontend build tools
-/node_modules
 /dist
 /coverage
 
@@ -112,13 +111,12 @@ Thumbs.db
 *.csr
 
 # Custom files and directories
-LOAN_APPLICATION_VALIDATION_MIGRATION_PLAN.md
-app/Http/Controllers/LoanApplicationController.old.php
 plans/
 datos_de_prueba/
 backup/
 *:Zone.Identifier
 
 # Agent
-.agent
-.agent/*
+.agent/
+
+session_track.*
